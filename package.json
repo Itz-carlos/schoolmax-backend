@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "name": "schoolmax-backend",
   "version": "1.0.0",
   "private": true,
@@ -15,5 +16,18 @@
     "express": "^4.21.2",
     "jsonwebtoken": "^9.0.2",
     "multer": "^2.5.0"
+=======
+  "name": "schoolmax",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SchoolMax - Role-Based School Management System (React + Express + SQLite)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend start",
+    "test": "npm --prefix backend test"
+>>>>>>> 235caf5 (update frontend)
   }
 }
