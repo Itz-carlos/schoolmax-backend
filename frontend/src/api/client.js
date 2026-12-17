@@ -1,3 +1,4 @@
+const BASE_URL = 'hTTPS://schoolmax.onrender.com';
 const TOKEN_KEY = 'schoolmax_token';
 
 export function getStoredToken() {
@@ -20,9 +21,10 @@ export async function apiRequest(path, options = {}) {
     ...options.headers
   };
 
-  const res = await fetch(`/api${path}`, {
+const res = await fetch(`${BASE_URL}/api${path}`, {
+
     ...options,
-    headers
+    ...headers
   });
 
   const data = await res.json().catch(() => ({}));
@@ -37,7 +39,7 @@ export async function apiRequest(path, options = {}) {
 
 export async function apiUpload(path, formData) {
   const token = getStoredToken();
-  const res = await fetch(`/api${path}`, {
+  const res = await fetch(`${BASE_URL}/api${path}`, {
     method: 'POST',
     headers: token ? { Authorization: `Bearer ${token}` } : {},
     body: formData
