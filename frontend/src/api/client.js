@@ -1,4 +1,4 @@
-const BASE_URL = 'hTTPS://schoolmax.onrender.com';
+const BASE_URL = 'hTTPS://schoolmax-backend-api.onrender.com';
 const TOKEN_KEY = 'schoolmax_token';
 
 export function getStoredToken() {
